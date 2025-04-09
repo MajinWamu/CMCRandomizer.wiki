@@ -1,0 +1,1 @@
+The Yi-Gi-Oh! Capsule Monster Coliseum lets you shuffle up just about everything in the game!
